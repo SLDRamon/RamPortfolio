@@ -302,13 +302,16 @@ section {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
 }
-.information-title h2 {
-  font-size: 1rem;
+/*.information-title h2 {
+  font-size: 1.5rem;
   margin-top: 2rem;
 }
+*/
 .information-title p {
   font-size: 1rem;
   text-align: justify;
+  position: justify;
+  margin-top: 2rem;
 }
 
 .resume-btn {

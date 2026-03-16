@@ -1,6 +1,6 @@
 const jobsSpan = document.querySelector(".jobs");
 
-const textArray = ["Front End Developer", "Freelancer"];
+const textArray = ["Computer Engineer","Front-end Developer"];
 const typingDelay = 100;
 const erasingDelay = 120;
 const newTextDelay = 950;
